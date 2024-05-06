@@ -4,13 +4,12 @@ Welcome to the sui-dapp-starter wiki!
 
 - [x] Implemented a monorepo architecture with pnpm workspaces.
 - [x] Added recommenced VSCode plugins through VSCode configuration.
-- [x] frontend: Added "@" import alias for the src folder to make the imports cleaner.
+- [x] frontend: Added "@" import alias for the /src folder to make the imports cleaner.
 - [x] frontend: Refactored the main code entry file by introducing reactRender() function.
 - [x] frontend: Created SuiProvider which encapsulates all Sui-related providers.
 - [x] frontend: Added Tailwind CSS with auto-ordering Tailwind classes through Prettier.
 - [x] frontend: Added opinionated Prettier configuration.
 - [x] frontend: Added configuration for localnet and testnet.
-- [x] docs: Added Prerequisites section to README.
-- [x] backend: Added local network management commands via Suibase.
 - [x] frontend: Implemented a Layout component to separate concerns.
 - [x] frontend: Added support for dark/light mode switching.
+- [x] backend: Added local network management commands via Suibase.

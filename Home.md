@@ -10,7 +10,7 @@ Welcome to the sui-dapp-starter wiki!
 - [x] frontend: SuiProvider to encapsulate all Sui-related providers.
 - [x] frontend: Tailwind CSS for easier styling with auto-ordering Tailwind classes through Prettier.
 - [x] frontend: Opinionated Prettier configuration to make code cleaner.
-- [x] frontend: Added support for localnet and testnet.
+- [x] frontend: Support for localnet and testnet.
 - [x] frontend: Layout component to separate concerns.
 - [x] frontend: Support for dark/light theme switching.
 - [x] backend: Local network management commands via Suibase.

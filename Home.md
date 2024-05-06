@@ -1,4 +1,4 @@
-## sui-dapp-starter wiki
+Welcome to the sui-dapp-starter wiki!
 
 ### Improvements (over the [official Sui e2e starter template](https://github.com/MystenLabs/sui/tree/main/sdk/create-dapp))
 

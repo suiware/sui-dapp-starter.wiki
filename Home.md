@@ -4,7 +4,7 @@ Welcome to the sui-dapp-starter wiki!
 
 - [x] Separate project with contributor-friendly license (MIT).
 - [x] Monorepo architecture with pnpm workspaces.
-- [x] VSCode plugin recommendation enabled.
+- [x] VSCode plugin recommendations enabled.
 - [x] frontend: Import alias (@) to make the imports cleaner.
 - [x] frontend: Cleaner main.tsx with reactRender() function.
 - [x] frontend: SuiProvider to wrap all Sui-related providers.

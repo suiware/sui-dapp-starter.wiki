@@ -13,3 +13,4 @@ Welcome to the sui-dapp-starter wiki!
 - [x] frontend: Implemented a Layout component to separate concerns.
 - [x] frontend: Added support for dark/light mode switching.
 - [x] backend: Added local network management commands via Suibase.
+- [x] frontend/backend: Implemented copying the deployed package ID to the frontend app configuration after deployment.

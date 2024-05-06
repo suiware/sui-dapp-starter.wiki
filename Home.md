@@ -7,7 +7,7 @@ Welcome to the sui-dapp-starter wiki!
 - [x] VSCode plugin recommendations enabled.
 - [x] frontend: Import alias (@) to make the imports cleaner.
 - [x] frontend: Cleaner main.tsx with reactRender() function.
-- [x] frontend: SuiProvider to wrap all Sui-related providers.
+- [x] frontend: SuiProvider to encapsulate all Sui-related providers.
 - [x] frontend: Tailwind CSS for easier styling with auto-ordering Tailwind classes through Prettier.
 - [x] frontend: Opinionated Prettier configuration to make code cleaner.
 - [x] frontend: Added support for localnet and testnet.

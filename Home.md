@@ -2,6 +2,7 @@ Welcome to the sui-dapp-starter wiki!
 
 ### Improvements (over the [official Sui e2e starter template](https://github.com/MystenLabs/sui/tree/main/sdk/create-dapp))
 
+- [x] Separate project with contributor-friendly license.
 - [x] Implemented a monorepo architecture with pnpm workspaces.
 - [x] Added recommenced VSCode plugins through VSCode configuration.
 - [x] frontend: Added "@" import alias for the /src folder to make the imports cleaner.

@@ -1,4 +1,4 @@
-Welcome to the sui-dapp-starter wiki!
+Welcome to the Sui dApp Starter Wiki!
 
 ### Improvements (over the [official Sui e2e starter template](https://github.com/MystenLabs/sui/tree/main/sdk/create-dapp))
 
@@ -15,3 +15,21 @@ Welcome to the sui-dapp-starter wiki!
 - [x] frontend: Support for dark/light theme switching.
 - [x] backend: Local network management commands via Suibase.
 - [x] frontend/backend: A script to automatically copy the deployed package ID to the frontend app configuration after deployment.
+- [x] backend: Integrated with [Local Sui Explorer](https://github.com/kkomelin/sui-explorer-local).
+- [x] frontend: Implemented UI notifications, integrated with Local Sui Explorer.
+
+### Ideas on how to make the starter even better
+
+- [x] Release ready-to-use fully-functional beta version to start collecting community feedback
+- [x] frontend: Better UI notifications
+- [ ] frontend: Develop better Sui Kit, Tailwind and Radix theme integration
+- [ ] frontend: Develop Sui-specific UI components
+- [ ] frontend: Add Arweave deployment scripts
+- [ ] backend: Add a Randomness usage example
+- [ ] docs: Develop a landing page
+- [ ] docs: Write/record how-to guides
+- [x] infra: Integrate with Local Sui Explorer
+- [ ] infra: Develop a cli tool for easier project creation
+- [ ] infra: Enable Husky and lint-staged for pre-commit
+- [x] infra: frontend: Enable Github Actions for linting
+- [ ] [YOUR FEATURE](https://github.com/kkomelin/sui-dapp-starter/issues/new)

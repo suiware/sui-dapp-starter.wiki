@@ -15,7 +15,7 @@ Welcome to the Sui dApp Starter Wiki!
 - [x] frontend: Support for dark/light theme switching.
 - [x] backend: Local network management commands via Suibase.
 - [x] frontend/backend: A script to automatically copy the deployed package ID to the frontend app configuration after deployment.
-- [x] backend: Integrated with [Local Sui Explorer](https://github.com/kkomelin/sui-explorer-local).
+- [x] infra: Integrated with [Local Sui Explorer](https://github.com/kkomelin/sui-explorer-local).
 - [x] frontend: Implemented UI notifications, integrated with Local Sui Explorer.
 
 ### Ideas on how to make the starter even better

@@ -32,6 +32,6 @@ Welcome to the Sui dApp Starter Wiki!
 - [ ] infra: Develop a cli tool for easier project creation
 - [ ] infra: Enable Husky and lint-staged for pre-commit
 - [x] infra: frontend: Enable Github Actions for linting
-- [ ] backed: Find a way to lint and format the backend contracts
+- [ ] backend: Find a way to lint and format the backend contracts
 - [ ] backend: Github Actions for linting and testing the contracts
 - [ ] [YOUR FEATURE](https://github.com/kkomelin/sui-dapp-starter/issues/new)

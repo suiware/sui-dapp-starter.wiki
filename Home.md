@@ -22,6 +22,7 @@ Welcome to the Sui dApp Starter Wiki!
 
 - [x] Release ready-to-use fully-functional beta version to start collecting community feedback
 - [x] frontend: Better UI notifications
+- [x] frontend: Add app icons and Web manifest
 - [ ] frontend: Develop better Sui Kit, Tailwind and Radix theme integration
 - [ ] frontend: Develop Sui-specific UI components
 - [ ] frontend: Add Arweave deployment scripts

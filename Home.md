@@ -15,8 +15,10 @@ Welcome to the Sui dApp Starter Wiki!
 - [x] frontend: Support for dark/light theme switching.
 - [x] backend: Local network management commands via Suibase.
 - [x] frontend/backend: A script to automatically copy the deployed package ID to the frontend app configuration after deployment.
-- [x] infra: Integrated with [Local Sui Explorer](https://github.com/kkomelin/sui-explorer-local).
+- [x] infra: Created [Local Sui Explorer](https://github.com/kkomelin/sui-explorer) based on the discontinued project by MystenLabs and adapted it to our local needs.
+- [x] infra: Created [Local Sui Explorer](https://github.com/kkomelin/sui-explorer-local) console management project.
 - [x] frontend: Implemented UI notifications, integrated with Local Sui Explorer.
+- [x] backend: Add an On-Chain Randomness usage example.
 
 ### Ideas on how to make the starter even better
 
@@ -26,7 +28,7 @@ Welcome to the Sui dApp Starter Wiki!
 - [ ] frontend: Develop better Sui Kit, Tailwind and Radix theme integration
 - [ ] frontend: Develop Sui-specific UI components
 - [ ] frontend: Add Arweave deployment scripts
-- [ ] backend: Add a Randomness usage example
+- [x] backend: Add a Randomness usage example
 - [ ] docs: Develop a landing page
 - [ ] docs: Write/record how-to guides
 - [x] infra: Integrate with Local Sui Explorer

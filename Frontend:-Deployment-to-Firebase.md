@@ -16,7 +16,7 @@ pnpm add -g firebase-tools
 pnpm frontend:deploy:init
 ```
 
-Chose your newly created Firebase project from the list.
+Chose your newly created Firebase project from the list.  
 Once you're asked for a project alias, enter "default".
 
 ### 4. Deploy to Firebase

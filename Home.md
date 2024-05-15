@@ -19,6 +19,7 @@ Welcome to the Sui dApp Starter Wiki!
 - [x] infra: Created [Local Sui Explorer](https://github.com/kkomelin/sui-explorer-local) console management tool.
 - [x] frontend: Implemented UI notifications, integrated with Local Sui Explorer.
 - [x] backend: Added an On-Chain Randomness usage example.
+- [x] fronend: Added Firebase deployment configuration and commands.
 
 ### Ideas on how to make the starter even better
 

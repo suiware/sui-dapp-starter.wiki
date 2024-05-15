@@ -10,7 +10,7 @@ pnpm add -g firebase-tools
 
 [Login to Firebase Console](https://console.firebase.google.com/) and create a new empty project.
 
-### 3. Init your project and associate with the Firebase project
+### 3. Init your project
 
 ```bash
 pnpm frontend:deploy:init

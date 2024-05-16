@@ -16,6 +16,7 @@ It will force Suibase to compile Sui binaries from sources.
 ## Could not start Local Sui Explorer
 
 ```
+$ pnpm localnet:explorer:start
 $ local-sui-explorer start
 Command failed with exist code 1.
 ```

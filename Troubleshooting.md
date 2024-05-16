@@ -14,11 +14,10 @@ precompiled_bin=false
 ```
 _It will force Suibase to compile Sui binaries from sources._
 
-Another option which reported working is:
+Another option which someone reported working is:
 
 ```
 localnet build
-localnet start
 ```
 
 ## Could not start Local Sui Explorer

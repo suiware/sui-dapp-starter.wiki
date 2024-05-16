@@ -1,0 +1,23 @@
+## MacOS
+
+### Error: Failed to download or extract precompiled binary for devnet
+
+1) Open `~/suibase/workdirs/localnet/suibase.yaml` and set Sui binaries version to a previous one:
+```
+force_tag: "devnet-v1.24.0"
+```
+
+If it doesn’t work, try setting:
+```
+precompiled_bin=false
+```
+It will force Suibase to compile Sui binaries from sources.
+
+## Could not start Local Sui Explorer
+
+```
+$ local-sui-explorer start
+Command failed with exist code 1.
+```
+
+Try installing Docker not as the Root user.

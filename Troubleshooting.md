@@ -1,6 +1,7 @@
 ## MacOS
 
 ### Error: Failed to download or extract precompiled binary for devnet
+If you run `localnet start` and receive the "Failed to download or extract precompiled binary" error.
 
 Open `~/suibase/workdirs/localnet/suibase.yaml` and set Sui binaries version to a previous one:
 ```
@@ -11,7 +12,14 @@ If it doesn’t work, try setting:
 ```
 precompiled_bin=false
 ```
-It will force Suibase to compile Sui binaries from sources.
+_It will force Suibase to compile Sui binaries from sources._
+
+Another option which reported working is:
+
+```
+localnet build
+localnet start
+```
 
 ## Could not start Local Sui Explorer
 

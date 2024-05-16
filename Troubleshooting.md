@@ -28,4 +28,4 @@ $ local-sui-explorer start
 Command failed with exist code 1.
 ```
 
-Try installing Docker as non-Root user.
+Try installing Docker as non-Root user or change permissions for docker files to be accessible for a non-Root user.

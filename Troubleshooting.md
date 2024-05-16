@@ -20,7 +20,7 @@ Another option which someone reported working is:
 localnet build
 ```
 
-## Could not start Local Sui Explorer
+### Could not start Local Sui Explorer
 
 ```
 $ pnpm localnet:explorer:start

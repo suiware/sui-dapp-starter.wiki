@@ -29,6 +29,7 @@ Welcome to the Sui dApp Starter Wiki!
 - [x] frontend: Add app icons and Web manifest
 - [ ] frontend: Develop better Sui Kit, Tailwind and Radix theme integration
 - [ ] frontend: Develop Sui-specific UI components
+- [x] frontend: Add Firebase deployment scripts
 - [ ] frontend: Add Arweave deployment scripts
 - [x] backend: Add a Randomness usage example
 - [ ] docs: Develop a landing page

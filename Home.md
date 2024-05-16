@@ -20,6 +20,7 @@ Welcome to the Sui dApp Starter Wiki!
 - [x] frontend: Implemented UI notifications, integrated with Local Sui Explorer.
 - [x] backend: Added an On-Chain Randomness usage example.
 - [x] fronend: Added Firebase deployment configuration and commands.
+- [x] frontend: Developed NetworkType component.
 
 ### Ideas on how to make the starter even better
 

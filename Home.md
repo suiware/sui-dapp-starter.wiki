@@ -20,7 +20,8 @@ Welcome to the Sui dApp Starter Wiki!
 - [x] frontend: Implemented UI notifications, integrated with Local Sui Explorer.
 - [x] backend: Added an On-Chain Randomness usage example.
 - [x] fronend: Added Firebase deployment configuration and commands.
-- [x] frontend: Developed NetworkType component.
+- [x] frontend: Developed useNetworkType hook and NetworkType component.
+- [x] frontend: Developed useBalance hook and Balance component.
 
 ### Ideas on how to make the starter even better
 
@@ -28,7 +29,7 @@ Welcome to the Sui dApp Starter Wiki!
 - [x] frontend: Better UI notifications
 - [x] frontend: Add app icons and Web manifest
 - [ ] frontend: Develop better Sui Kit, Tailwind and Radix theme integration
-- [ ] frontend: Develop Sui-specific UI components
+- [x] frontend: Develop Sui-specific UI components (NetworkType, Balance)
 - [x] frontend: Add Firebase deployment scripts
 - [ ] frontend: Add Arweave deployment scripts
 - [x] backend: Add a Randomness usage example

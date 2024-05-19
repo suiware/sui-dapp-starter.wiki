@@ -1,3 +1,10 @@
+### Improvements over some frontend-only starters
+
+- Monorepo project with a backend package, which includes a demo Move contract with automated tests
+- A cli tool for easy project creation [create-sui-dapp](https://github.com/kkomelin/create-sui-dapp)
+- Automatic backend->frontend integration (your frontend knows about your deployed package automatically)
+- Integrated Local Sui Explorer
+
 ### Improvements (over the [official Sui e2e starter template](https://github.com/MystenLabs/sui/tree/main/sdk/create-dapp))
 
 - Separate project with contributor-friendly license (MIT) to easier use and contribute.
@@ -20,9 +27,3 @@
 - fronend: Added Firebase deployment configuration and commands.
 - frontend: Developed several useful hooks and UI components: useNetworkType, NetworkType, useBalance, Balance, useFaucet, Faucet
 
-### Improvements over some frontend-only starters
-
-- Monorepo project with a backend package, which includes a demo Move contract with automated tests
-- A cli tool for easy project creation [create-sui-dapp](https://github.com/kkomelin/create-sui-dapp)
-- Automatic backend->frontend integration (your frontend knows about your deployed package automatically)
-- Integrated Local Sui Explorer

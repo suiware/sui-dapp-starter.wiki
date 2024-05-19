@@ -3,7 +3,7 @@
 - Monorepo project with a backend package, which includes a demo Move contract with automated tests
 - A cli tool for easy project creation [create-sui-dapp](https://github.com/kkomelin/create-sui-dapp)
 - Automatic backend->frontend integration (your frontend knows about your deployed package automatically)
-- Integrated Local Sui Explorer
+- Integrated [Local Sui Explorer](https://github.com/kkomelin/sui-explorer-local)
 
 ### Improvements (over the [official Sui e2e starter template](https://github.com/MystenLabs/sui/tree/main/sdk/create-dapp))
 

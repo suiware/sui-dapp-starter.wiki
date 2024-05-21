@@ -25,5 +25,5 @@
 - frontend: Implemented UI notifications, integrated with Local Sui Explorer.
 - backend: Added an On-Chain Randomness usage example.
 - fronend: Added Firebase deployment configuration and commands.
-- frontend: Developed several useful hooks and UI components: useNetworkType, NetworkType, useBalance, Balance, useFaucet, Faucet
+- frontend: Developed several useful hooks and UI components: useNetworkType, NetworkType, useBalance, Balance, useFaucet, Faucet, NetworkSupportChecker
 

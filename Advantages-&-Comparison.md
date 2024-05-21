@@ -18,7 +18,7 @@
 - frontend: Support for localnet and testnet.
 - frontend: Layout component to separate concerns.
 - frontend: Support for dark/light theme switching.
-- backend: Local network management commands via Suibase.
+- backend: Simplified network management commands via [Suibase](https://suibase.io/).
 - frontend/backend: A script to automatically copy the deployed package ID to the frontend app configuration after deployment.
 - infra: Created [Local Sui Explorer](https://github.com/kkomelin/sui-explorer) based on the discontinued project by MystenLabs and adapted it to our local needs.
 - infra: Created [Local Sui Explorer](https://github.com/kkomelin/sui-explorer-local) console management tool.

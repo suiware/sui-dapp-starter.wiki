@@ -10,12 +10,12 @@
 - Separate project with contributor-friendly license (MIT) to easier use and contribute.
 - Monorepo architecture with pnpm workspaces.
 - VSCode plugin recommendations enabled.
-- frontend: Import alias (@) to make the imports cleaner.
+- frontend: Import alias "~~" to make the imports cleaner.
 - frontend: Cleaner main.tsx with reactRender() function.
 - frontend: SuiProvider to encapsulate all Sui-related providers.
 - frontend: Tailwind CSS for easier styling with auto-ordering Tailwind classes through Prettier.
 - frontend: Opinionated Prettier configuration to make code cleaner.
-- frontend: Support for localnet and testnet.
+- frontend: Support for all networks.
 - frontend: Layout component to separate concerns.
 - frontend: Support for dark/light theme switching.
 - backend: Simplified network management commands via [Suibase](https://suibase.io/).

@@ -1,1 +1,0 @@
-This page has been moved to our [Documentation Site](https://sui-dapp-starter.dev/docs/misc/troubleshooting)

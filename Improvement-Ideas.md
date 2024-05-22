@@ -1,1 +1,0 @@
-The page has been moved to the [Documentation Site](https://sui-dapp-starter.dev/docs/misc/ideas)
